@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guanajuato para Niños | Aventura Educativa</title>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <!-- <link rel="stylesheet" href="../GuanajuatoKids/TailwindCSS/fonts_googleapis_v3.css"> -->
+     
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../GuanajuatoKids/fuentes.css">
+
+    <!--
+    <link rel="stylesheet" href="Flowbite_TailwindCSS/flowbite.min.css">
+    <script src="Flowbite_TailwindCSS/flowbite.min.js"></script> -->
+    
+    <script src="TailwindCSS/tailwind.js"></script>
+    <script src="TailwindCSS/puter.js"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'title': ['Fredoka One', 'cursive'],
+                    },
+                    colors: {
+                        'primary': '#1e71ed',
+                        'title-mustard': '#f59e0b',
+                        'role-student': '#f97316', // Naranja
+                        'role-parent': '#facc15',  // Amarillo
+                        'role-teacher': '#22c55e', // Verde
+                        'role-visitor': '#6b7280', // Gris
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-100 dark:bg-slate-900">
+
+    <div id="app-container" class="min-h-screen flex flex-col">
+        <!-- Header -->
+        <header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg shadow-md sticky top-0 z-40">
+            <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+                <a href="index.html" class="logo-container flex items-center gap-3 group">
+                    <!--
+                    <img src="https://placehold.co/50x50/3b82f6/ffffff?text=GTO" alt="Logo Guanajuato" class="logo-img rounded-full transition-transform group-hover:-rotate-12">
+                    <h1 class="font-title text-2xl md:text-3xl text-slate-800 dark:text-white">Guanajuato Kids</h1> -->
+                   
+                    <img src="img/LOGO SEG 2022-01.png" alt="Logo Guanajuato" class="logo-img rounded-full transition-transform group-hover:-rotate-12">
+                    <h1 class="font-title text-2xl md:text-3xl text-slate-800 dark:text-white"></h1>
+
+                </a>
+                <div class="flex items-center gap-2 md:gap-4">
+                    <!-- Botones de Navegación para Jugador Logueado -->
+                    <a id="nav-asistente" href="asistente.html" class="nav-profile-btn btn-3d hidden bg-teal-500 text-white border-teal-700 px-4 py-2 text-sm">Asistente IA</a>
+                    <a id="nav-juegos" href="juegos.html" class="nav-profile-btn btn-3d hidden bg-blue-500 text-white border-blue-700 px-4 py-2 text-sm">Juegos</a>
+                    <a id="nav-tienda" href="tienda.html" class="nav-profile-btn btn-3d hidden bg-amber-500 text-white border-amber-700 px-4 py-2 text-sm">Tienda</a>
+                    <a id="nav-logros" href="logros.html" class="nav-profile-btn btn-3d hidden bg-green-500 text-white border-green-700 px-4 py-2 text-sm">Logros</a>
+                    
+                    <button id="theme-toggle-btn" class="p-2 rounded-full bg-slate-200 dark:bg-slate-700 text-amber-500 hover:scale-110 transition-transform">
+                        <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M12 12a5 5 0 100-10 5 5 0 000 10z" /></svg>
+                        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                    </button>
+                    
+                    <!-- Menú de Perfil del Jugador -->
+                    <div id="profile-menu-container" class="hidden relative">
+                        <button id="profile-menu-button" class="flex items-center gap-3 p-2 rounded-full bg-slate-200 dark:bg-slate-600 transition-transform hover:scale-105">
+                            <span id="profile-menu-name" class="font-bold text-slate-700 dark:text-slate-200 hidden sm:block"></span>
+                            <img id="profile-menu-avatar" src="" alt="Avatar del jugador" class="w-10 h-10 rounded-full border-2 border-primary">
+                        </button>
+                        <div id="profile-dropdown" class="hidden absolute right-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-lg ring-1 ring-black ring-opacity-5 py-1 z-50">
+                            <a href="#" id="change-profile-btn" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700">Cambiar de Perfil</a>
+                            <a href="#" id="modify-profile-btn" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700">Modificar Perfil</a>
+                            <a href="#" id="delete-profile-btn" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50 dark:hover:bg-red-900/20">Borrar Perfil</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="flex-grow container mx-auto p-4 sm:p-6 lg:p-8 flex items-center justify-center">
+            
+            <section id="role-selection" class="hidden w-full max-w-4xl mx-auto bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-2xl">
+                <h2 class="font-title text-4xl md:text-5xl text-title-mustard text-center mb-8">¡Bienvenido!</h2>
+                <div class="grid grid-cols-2 md:grid-cols-12 gap-6">
+
+                    <!--
+                    <button id="role-student" class="col-span-2 md:col-span-12 btn-3d bg-role-student text-white border-orange-700 p-4 flex flex-col justify-between items-center h-48">
+                        <span class="font-bold text-2xl">Soy Estudiante</span>
+                        <img src="img/student.png" alt="Icono de Estudiante" class="w-24 h-24" onerror="this.onerror=null;this.src='https://placehold.co/96x96/f97316/ffffff?text=🎓';">
+                    </button> -->
+
+                    <!-- Code: Marco Flores-->
+                    <button id="role-student" class="col-span-2 md:col-span-12">
+                        <img src="img/Botones/btn_Estudiantes.png">
+                    </button>
+                    
+                    <!--
+                    <button data-role="parent" class="col-span-1 md:col-span-4 btn-3d bg-role-parent text-white border-yellow-600 p-4 flex flex-col justify-between items-center h-40">
+                        <span class="font-bold text-xl">Padre o Madre</span>
+                        <img src="img/parent.png" alt="Icono de Padre o Madre" class="w-20 h-20" onerror="this.onerror=null;this.src='https://placehold.co/80x80/facc15/ffffff?text=👨‍👩‍👧‍👦';">
+                    </button> -->
+
+                    <!-- Code: Marco Flores-->
+                    <button data-role="parent" class="col-span-1 md:col-span-4">
+                        <img src="img/Botones/btn_Padres.png">
+                    </button>
+
+                    <!--
+                    <button data-role="teacher" class="col-span-1 md:col-span-4 btn-3d bg-role-teacher text-white border-green-700 p-4 flex flex-col justify-between items-center h-40">
+                        <span class="font-bold text-xl">Docente</span>
+                        <img src="img/teacher.png" alt="Icono de Docente" class="w-20 h-20" onerror="this.onerror=null;this.src='https://placehold.co/80x80/22c55e/ffffff?text=👩‍🏫';">
+                    </button> -->
+
+                    <!-- Code: Marco Flores-->
+                    <button data-role="teacher" class="col-span-1 md:col-span-4">
+                        <img src="img/Botones/btn_Docente.png">
+                    </button>
+
+                    <!--
+                    <button data-role="external" class="col-span-2 md:col-span-4 btn-3d bg-role-visitor text-white border-gray-700 p-4 flex flex-col justify-between items-center h-40">
+                        <span class="font-bold text-xl">Visitante</span>
+                        <img src="img/visitor.png" alt="Icono de Visitante" class="w-20 h-20" onerror="this.onerror=null;this.src='https://placehold.co/80x80/6b7280/ffffff?text=🌐';">
+                    </button> -->
+
+                    <!-- Code: Marco Flores-->
+                    <button data-role="external" class="col-span-2 md:col-span-4">
+                        <img src="img/Botones/btn_Visitante.png">
+                    </button>
+        
+                    <img src="img/Botones/btn_Padres.png" class="col-span-2 md:col-span-4 prueba">
+                     <img src="img/Botones/LogoPIL.png" class="col-span-2 md:col-span-4 prueba2">
+                    <img src="img/Botones/btn_Padres.png" class="col-span-2 md:col-span-4 prueba">
+
+                </div>
+
+            </section>
+
+           
+
+            
+            
+            <section id="player-dashboard" class="hidden text-center">
+                 <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-2xl">
+                    <div class="flex flex-col items-center gap-4 mb-6">
+                        <img id="player-avatar" src="" alt="Avatar del jugador" class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
+                        <h2 id="player-greeting" class="font-title text-4xl md:text-5xl text-title-mustard"></h2>
+                        <p class="text-slate-500 dark:text-slate-400 text-lg">¿Listo para una nueva aventura?</p>
+                    </div>
+
+                    <div class="w-full max-w-md mx-auto flex flex-col items-center justify-center gap-6">
+                        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <a href="juegos.html" class="btn-3d bg-blue-500 text-white border-blue-700 px-8 py-4 text-xl">Juega Ahora</a>
+                            <a href="tienda.html" class="btn-3d bg-amber-500 text-white border-amber-700 px-8 py-4 text-xl">Visita la Tienda</a>
+                        </div>
+                        <a href="#" class="w-full btn-3d bg-purple-500 text-white border-purple-700 px-12 py-5 text-2xl">Visita PIL</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Contenedor de Modales -->
+    <div id="modal-backdrop" class="fixed inset-0 bg-black bg-opacity-70 z-50 hidden items-center justify-center p-4">
+        
+        <div id="modal-registro-estudiante" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                <h3 class="font-title text-2xl text-title-mustard">¡Crea tu Perfil de Explorador!</h3>
+                <button class="close-modal-btn text-3xl text-slate-400 hover:text-red-500 transition-colors">&times;</button>
+            </div>
+            <form id="student-registration-form" class="relative flex-grow overflow-y-auto p-6 sm:p-8 space-y-6">
+                <div>
+                    <label for="username" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Nombre de Usuario</label>
+                    <input type="text" id="username" name="username" placeholder="Ej. SuperExplorador25" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                </div>
+                <div>
+                    <span class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">Género</span>
+                    <div class="flex gap-4">
+
+                        <!--
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-blue-50 dark:has-[:checked]:bg-blue-900/20 has-[:checked]:border-blue-500">
+                            <img src="img/boy.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/3b82f6/ffffff?text=♂';">
+                            <input type="radio" name="gender" value="boy" class="accent-blue-500" checked>
+                            <span>Niño</span>
+                        </label> -->
+
+                        <!--
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-pink-50 dark:has-[:checked]:bg-pink-900/20 has-[:checked]:border-pink-500">
+                            <img src="img/girl.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/ec4899/ffffff?text=♀';">
+                            <input type="radio" name="gender" value="girl" class="accent-pink-500">
+                            <span>Niña</span>
+                        </label> -->
+
+
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-blue-50 dark:has-[:checked]:bg-blue-900/20 has-[:checked]:border-blue-500">
+                            <img src="../GuanajuatoKids/img/nino.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/3b82f6/ffffff?text=♂';">
+                            <input type="radio" name="gender" value="boy" class="accent-blue-500" checked>
+                            <span>Niño</span>
+                        </label>
+
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-pink-50 dark:has-[:checked]:bg-pink-900/20 has-[:checked]:border-pink-500">
+                            <img src="../GuanajuatoKids/img/nina.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/ec4899/ffffff?text=♀';">
+                            <input type="radio" name="gender" value="girl" class="accent-pink-500">
+                            <span>Niña</span>
+                        </label>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">Edad: <span id="age-display" class="text-blue-600 font-black text-lg">8</span> años</label>
+                    <input type="range" id="age" name="age" min="4" max="15" value="8" class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none">
+                </div>
+                <div>
+                    <label for="municipality" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Tu Municipio de Guanajuato</label>
+                    <select id="municipality" name="municipality" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                        <option value="">Selecciona uno...</option>
+                    </select>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full btn-3d bg-green-500 text-white border-green-700 py-3 text-xl">¡Comenzar Aventura!</button>
+                </div>
+                <div id="registration-loader" class="absolute inset-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm hidden items-center justify-center flex-col gap-4 rounded-b-2xl">
+                    <svg class="animate-spin h-10 w-10 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    <p class="text-lg font-bold text-slate-700 dark:text-slate-200">Registrando tu perfil...</p>
+                </div>
+            </form>
+        </div>
+
+        <div id="modal-modificar-perfil" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-md flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                <h3 class="font-title text-2xl text-title-mustard">Modificar Perfil</h3>
+                <button class="close-modal-btn text-3xl text-slate-400 hover:text-red-500 transition-colors">&times;</button>
+            </div>
+            <form id="modify-profile-form" class="p-6 space-y-4">
+                <div>
+                    <label for="modify-username" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Nuevo Nombre de Usuario</label>
+                    <input type="text" id="modify-username" name="username" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500" required>
+                </div>
+                <button type="submit" class="w-full btn-3d bg-green-500 text-white border-green-700 py-3 text-lg">Guardar Cambios</button>
+            </form>
+        </div>
+
+        <div id="modal-confirmar-borrado" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-md flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700">
+                <h3 class="font-title text-2xl text-red-500 text-center">¿Estás seguro?</h3>
+            </div>
+            <div class="p-6 text-center space-y-4">
+                <p class="text-slate-600 dark:text-slate-300">Esta acción es permanente y no se puede deshacer. Perderás todo tu progreso, monedas y avatares.</p>
+                <div class="flex gap-4 justify-center">
+                    <button id="confirm-delete-btn" class="btn-3d bg-red-600 text-white border-red-800 px-6 py-2">Sí, Borrar</button>
+                    <button class="close-modal-btn btn-3d bg-slate-400 text-slate-800 border-slate-600 px-6 py-2">Cancelar</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="iframe-modal" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-3xl h-[90vh] flex flex-col modal-animate">
+            <div class="p-4 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                <h3 id="iframe-modal-title" class="font-title text-xl text-title-mustard">Formulario</h3>
+                <button class="close-modal-btn text-3xl text-slate-400 hover:text-red-500 transition-colors">&times;</button>
+            </div>
+            <div class="flex-grow p-1">
+                <iframe id="iframe-modal-content" src="" class="w-full h-full border-0" allowfullscreen>Cargando…</iframe>
+            </div>
+        </div>
+
+        <div id="privacy-modal" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-lg max-h-[90vh] flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700">
+                <h3 class="font-title text-2xl text-title-mustard text-center">¡Cuidamos tu Información!</h3>
+            </div>
+            <div class="flex-grow overflow-y-auto p-6 sm:p-8 space-y-4 text-slate-600 dark:text-slate-300 text-center">
+                <p>¡Hola, explorador! Antes de empezar la aventura, es importante que sepas que cuidamos tus datos.</p>
+                <p>No te preocupes, solo guardamos tu nombre de usuario y progreso del juego para que tu experiencia sea la mejor. ¡No compartimos tu información con nadie más!</p>
+                <p>Pide a tus papás o a tu maestro que lean el aviso de privacidad completo si tienes dudas.</p>
+                <a href="https://www.seg.guanajuato.gob.mx/SitePages/Aviso_privacidad.aspx" target="_blank" class="text-blue-500 hover:underline">Ver Aviso de Privacidad Oficial</a>
+            </div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-900/50 flex justify-center">
+                <button id="accept-privacy-btn" class="w-full max-w-xs btn-3d bg-green-500 text-white border-green-700 py-3 text-lg">¡Entendido, a jugar!</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="effects-container"></div>
+
+    <script src="js/config.js" type="module"></script>
+    <script src="js/ui.js" type="module"></script>
+    <script src="js/player-data.js" type="module"></script>
+    <script src="js/registro.js" type="module"></script>
+    <script src="js/app.js" type="module"></script>
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guanajuato para Niños | Aventura Educativa</title>
+    <!-- <script src="https://cdn.tailwindcss.com"></script>-->
+
+    <script src="TailwindCSS/tailwind.js"></script>
+    <script src="TailwindCSS/puter.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1e71ed',
+                        'title-mustard': '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-primary text-slate-800">
+
+    <div id="app-container" class="min-h-screen flex flex-col">
+        <!-- Header -->
+        <header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg shadow-md sticky top-0 z-40">
+            <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+                <a href="index.html" class="logo-container flex items-center gap-3 group">
+                    <img src="https://placehold.co/50x50/3b82f6/ffffff?text=GTO" alt="Logo Guanajuato" class="logo-img rounded-full transition-transform group-hover:-rotate-12">
+                    <h1 class="font-title text-2xl md:text-3xl text-slate-800 dark:text-white">Guanajuato Kids</h1>
+                </a>
+                <div class="flex items-center gap-2 md:gap-4">
+                    <button id="theme-toggle-btn" class="p-2 rounded-full bg-slate-200 dark:bg-slate-700 text-amber-500 hover:scale-110 transition-transform">
+                        <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M12 12a5 5 0 100-10 5 5 0 000 10z" /></svg>
+                        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                    </button>
+                    <div id="profile-menu-container" class="hidden relative">
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="flex-grow container mx-auto p-4 sm:p-6 lg:p-8 flex items-center justify-center">
+            <!-- El contenido principal (role-selection o player-dashboard) se mostrará aquí con JS -->
+            <section id="role-selection" class="hidden w-full max-w-4xl mx-auto bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-2xl">
+                <h2 class="font-title text-4xl md:text-5xl text-title-mustard text-center mb-8">¡Bienvenido!</h2>
+                <div class="grid grid-cols-2 md:grid-cols-12 gap-6">
+                    <button id="role-student" class="col-span-2 md:col-span-12 btn-3d bg-blue-500 text-white border-blue-700 p-6 text-xl flex flex-col items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" viewBox="0 0 20 20" fill="currentColor"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 011.07 0l3.25 1.5c.46.212.98.212 1.44 0l3.25-1.5a.999.999 0 011.07 0L17.91 7.09a1 1 0 000-1.84l-7-3zM3 9.36l5.25 2.42a1.999 1.999 0 001.44 0L15 9.36V13a1 1 0 11-2 0V9.8l-2.25 1.04a1.999 1.999 0 01-1.44 0L7 9.8V13a1 1 0 11-2 0V9.36z" /></svg>
+                        <span>Soy Estudiante</span>
+                    </button>
+                    <button data-role="parent" class="col-span-1 md:col-span-4 btn-3d bg-amber-500 text-white border-amber-700 p-4 text-lg flex flex-col items-center gap-2">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" viewBox="0 0 20 20" fill="currentColor"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3.004 3.004 0 013.75-2.906z" /></svg>
+                        <span>Padre o Madre</span>
+                    </button>
+                    <button data-role="teacher" class="col-span-1 md:col-span-4 btn-3d bg-green-500 text-white border-green-700 p-4 text-lg flex flex-col items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 4a1 1 0 011 1v3a1 1 0 11-2 0V9a1 1 0 011-1z" clip-rule="evenodd" /></svg>
+                        <span>Docente</span>
+                    </button>
+                    <button data-role="external" class="col-span-2 md:col-span-4 btn-3d bg-slate-500 text-white border-slate-700 p-4 text-lg flex flex-col items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.528-1.973 6.012 6.012 0 011.912 2.706C16.27 9.34 16.022 10 15.5 10a1.5 1.5 0 01-1.462-1.233 2.003 2.003 0 00-3.076 0A1.5 1.5 0 019.5 10c-.522 0-.77 1.34-.468 2.233a2.003 2.003 0 003.076 0A1.5 1.5 0 0113.5 14c.522 0 .77-1.34-.468-2.233a2.003 2.003 0 00-3.076 0A1.5 1.5 0 019.5 14c-.522 0-.77-1.34-.468-2.233a2.003 2.003 0 00-3.076 0A1.5 1.5 0 014.5 14c.522 0 .77-1.34-.468-2.233A2.003 2.003 0 006 9.5a1.5 1.5 0 01-1.462-1.233A6.012 6.012 0 014.332 8.027z" clip-rule="evenodd" /></svg>
+                        <span>Visitante</span>
+                    </button>
+                </div>
+            </section>
+            
+            <section id="player-dashboard" class="hidden text-center"></section>
+        </main>
+    </div>
+
+    <!-- Contenedor de Modales -->
+    <div id="modal-backdrop" class="fixed inset-0 bg-black bg-opacity-70 z-50 hidden items-center justify-center p-4">
+        
+        <!-- Modal de Registro de Estudiante -->
+        <div id="modal-registro-estudiante" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                <h3 class="font-title text-2xl text-title-mustard">¡Crea tu Perfil de Explorador!</h3>
+                <button class="close-modal-btn text-3xl text-slate-400 hover:text-red-500 transition-colors">&times;</button>
+            </div>
+            <form id="student-registration-form" class="relative flex-grow overflow-y-auto p-6 sm:p-8 space-y-6">
+                <div>
+                    <label for="username" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Nombre de Usuario</label>
+                    <input type="text" id="username" name="username" placeholder="Ej. SuperExplorador25" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                </div>
+                <div>
+                    <span class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">Género</span>
+                    <div class="flex gap-4">
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-blue-50 dark:has-[:checked]:bg-blue-900/20 has-[:checked]:border-blue-500">
+                            <input type="radio" name="gender" value="boy" class="accent-blue-500" checked>
+                            <span>Niño</span>
+                        </label>
+                        <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-pink-50 dark:has-[:checked]:bg-pink-900/20 has-[:checked]:border-pink-500">
+                            <input type="radio" name="gender" value="girl" class="accent-pink-500">
+                            <span>Niña</span>
+                        </label>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">Edad: <span id="age-display" class="text-blue-600 font-black text-lg">8</span> años</label>
+                    <input type="range" id="age" name="age" min="4" max="15" value="8" class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none">
+                </div>
+                <div>
+                    <label for="municipality" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Tu Municipio de Guanajuato</label>
+                    <select id="municipality" name="municipality" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                        <option value="">Selecciona uno...</option>
+                    </select>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full btn-3d bg-green-500 text-white border-green-700 py-3 text-xl">¡Comenzar Aventura!</button>
+                </div>
+
+                <div id="registration-loader" class="absolute inset-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm hidden items-center justify-center flex-col gap-4 rounded-b-2xl">
+                    <svg class="animate-spin h-10 w-10 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    <p class="text-lg font-bold text-slate-700 dark:text-slate-200">Registrando tu perfil...</p>
+                </div>
+            </form>
+        </div>
+
+        <!-- Modal para Formularios de MS Forms -->
+        <div id="iframe-modal" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-3xl h-[90vh] flex flex-col modal-animate">
+            <div class="p-4 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                <h3 id="iframe-modal-title" class="font-title text-xl text-title-mustard">Formulario</h3>
+                <button class="close-modal-btn text-3xl text-slate-400 hover:text-red-500 transition-colors">&times;</button>
+            </div>
+            <div class="flex-grow p-1">
+                <iframe id="iframe-modal-content" src="" class="w-full h-full border-0" allowfullscreen>Cargando…</iframe>
+            </div>
+        </div>
+
+        <!-- Modal de Aviso de Privacidad -->
+        <div id="privacy-modal" class="modal hidden bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-lg max-h-[90vh] flex flex-col modal-animate">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-700">
+                <h3 class="font-title text-2xl text-title-mustard text-center">¡Cuidamos tu Información!</h3>
+            </div>
+            <div class="flex-grow overflow-y-auto p-6 sm:p-8 space-y-4 text-slate-600 dark:text-slate-300 text-center">
+                <p>¡Hola, explorador! Antes de empezar la aventura, es importante que sepas que cuidamos tus datos.</p>
+                <p>No te preocupes, solo guardamos tu nombre de usuario y progreso del juego para que tu experiencia sea la mejor. ¡No compartimos tu información con nadie más!</p>
+                <p>Pide a tus papás o a tu maestro que lean el aviso de privacidad completo si tienes dudas.</p>
+                <a href="https://www.seg.guanajuato.gob.mx/SitePages/Aviso_privacidad.aspx" target="_blank" class="text-blue-500 hover:underline">Ver Aviso de Privacidad Oficial</a>
+            </div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-900/50 flex justify-center">
+                <button id="accept-privacy-btn" class="w-full max-w-xs btn-3d bg-green-500 text-white border-green-700 py-3 text-lg">¡Entendido, a jugar!</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="effects-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/config.js" type="module"></script>
+    <script src="js/ui.js" type="module"></script>
+    <script src="js/player-data.js" type="module"></script>
+    <script src="js/registro.js" type="module"></script>
+    <script src="js/app.js" type="module"></script>
+    <script src="js/main.js" type="module"></script>
+</body>
+</html>
