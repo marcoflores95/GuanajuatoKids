@@ -122,12 +122,50 @@ body.dark {
     display: grid;
     place-items: center;
 }
-.prueba{
-   /* display: none; */
+
+body{
+    border: solid 5px purple;
 }
 
-.prueba2{
+.container{
+    border: solid 2px red;
+}
+
+.w-full{
+   border: solid 2px orange; 
+}
+
+.grid{
+    border: solid 2px green;
+}
+
+.contenedor{
+    border: solid 2px blue;
     display: flex;
     justify-items: center;
-    align-items: center;
+    align-items: center; 
+    margin: 1%;
+}
+
+.contenedor img{
+    border: solid 2px green;
+    display: flex;
+    max-width: 100%;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.contenedor2{
+    border: solid 2px red;
+    display: flex;
+    justify-items: center;
+    align-items: center; 
+    margin: 1%;
+}
+
+.contenedor2 img{
+    border: solid 2px green;
+    display: flex;
+    max-width: 100%;
+    width: 100%;
 }
