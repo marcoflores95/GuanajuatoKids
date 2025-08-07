@@ -13,6 +13,9 @@
     <script src="TailwindCSS/puter.js"></script>
 
     <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { title: ['Fredoka One', 'cursive'], body: ['Poppins', 'sans-serif'] }, colors: { primary: '#1e71ed', secondary: '#f59e0b', success: '#22c55e', danger: '#ef4444', 'title-mustard': '#f59e0b' } } } }
+    </script>
 </head>
 <body class="bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-200">
 
@@ -32,6 +35,7 @@
                         <div class="bg-sky-100 text-sky-600 dark:text-sky-300 dark:bg-sky-900/50 py-1 px-3 rounded-full flex items-center gap-2">
                             ⏳ <span id="credits-timer-text">--:--</span>
                         </div>
+                        
                     </div>
                     <button id="theme-toggle-btn" class="p-2 rounded-full bg-slate-200 dark:bg-slate-700 text-amber-500 hover:scale-110 transition-transform">
                         <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M12 12a5 5 0 100-10 5 5 0 000 10z" /></svg>

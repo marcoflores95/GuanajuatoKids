@@ -56,8 +56,10 @@
                 <div class="flex items-center gap-2 md:gap-4">
                     <!-- Botones de Navegación para Jugador Logueado -->
                     <a id="nav-asistente" href="asistente.html" class="nav-profile-btn btn-3d hidden bg-teal-500 text-white border-teal-700 px-4 py-2 text-sm">Asistente IA</a>
-                    <a id="nav-juegos" href="juegos.html" class="nav-profile-btn btn-3d hidden bg-blue-500 text-white border-blue-700 px-4 py-2 text-sm">Juegos</a>
-                    <a id="nav-tienda" href="tienda.html" class="nav-profile-btn btn-3d hidden bg-amber-500 text-white border-amber-700 px-4 py-2 text-sm">Tienda</a>
+                    <!--
+                        <a id="nav-juegos" href="juegos.html" class="nav-profile-btn btn-3d hidden bg-blue-500 text-white border-blue-700 px-4 py-2 text-sm">Juegos</a>
+                        <a id="nav-tienda" href="tienda.html" class="nav-profile-btn btn-3d hidden bg-amber-500 text-white border-amber-700 px-4 py-2 text-sm">Tienda</a>
+                    -->
                     <a id="nav-logros" href="logros.html" class="nav-profile-btn btn-3d hidden bg-green-500 text-white border-green-700 px-4 py-2 text-sm">Logros</a>
                     
                     <button id="theme-toggle-btn" class="p-2 rounded-full bg-slate-200 dark:bg-slate-700 text-amber-500 hover:scale-110 transition-transform">
@@ -172,7 +174,7 @@
 
                         <div class="contenedor2">
                             <a href="#">
-                                <img src="img/Botones/btn_Pil.png" alt="Iniciar PIL">
+                                <img src="img/Botones/btn_Pil.png" alt="Iniciar PIL" class="btn-3d">
                                 <!-- <img src="img/LOGO SEG 2022-01.png" alt="Logo Guanajuato" class="logo-img rounded-full transition-transform group-hover:-rotate-12"> -->
                             </a>  
                         </div>
@@ -197,7 +199,8 @@
             <form id="student-registration-form" class="relative flex-grow overflow-y-auto p-6 sm:p-8 space-y-6">
                 <div>
                     <label for="username" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Nombre de Usuario</label>
-                    <input type="text" id="username" name="username" placeholder="Ej. SuperExplorador25" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
+                    <!-- <input type="text" id="username" name="username" placeholder="Ej. SuperExplorador25" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required> -->
+                    <input type="text" id="username" name="username" placeholder="Ej. SuperExplorador25" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
                 </div>
                 <div>
                     <span class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">Género</span>
@@ -219,14 +222,14 @@
 
 
                         <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-blue-50 dark:has-[:checked]:bg-blue-900/20 has-[:checked]:border-blue-500">
-                            <!-- <img src="../GuanajuatoKids/img/nino.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/3b82f6/ffffff?text=♂';"> -->
+                            <!-- <img src="" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/3b82f6/ffffff?text=♂';"> -->
                             <img src="img/Botones/nino.png" alt="Niño">
                             <input type="radio" name="gender" value="boy" class="accent-blue-500" checked>
                             <span>Niño</span>
                         </label>
 
                         <label class="flex-1 flex items-center gap-3 p-3 border-2 border-slate-200 dark:border-slate-700 rounded-lg has-[:checked]:bg-pink-50 dark:has-[:checked]:bg-pink-900/20 has-[:checked]:border-pink-500">
-                            <!-- <img src="../GuanajuatoKids/img/nina.png" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/ec4899/ffffff?text=♀';"> -->
+                            <!-- <img src="" class="w-12 h-12" onerror="this.onerror=null;this.src='https://placehold.co/48x48/ec4899/ffffff?text=♀';"> -->
                             <img src="img/Botones/nina.png" alt="Niña">
                             <input type="radio" name="gender" value="girl" class="accent-pink-500">
                             <span>Niña</span>
@@ -238,10 +241,19 @@
                     <input type="range" id="age" name="age" min="4" max="15" value="8" class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none">
                 </div>
                 <div>
+                    <!--
                     <label for="municipality" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Tu Municipio de Guanajuato</label>
                     <select id="municipality" name="municipality" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500" required>
                         <option value="">Selecciona uno...</option>
+                    </select> -->
+
+                    <!-- Code: Marco -->
+                    <div class="mb-8 max-w-2xl mx-auto">
+                    <select id="municipality" name="municipality" class="w-full p-4 text-lg border-2 border-slate-300 dark:border-slate-600 rounded-xl focus:ring-4 focus:ring-blue-300 focus:border-blue-500 interactive-cursor bg-white">
+                        <option value="">-- Elige tu municipio --</option>
                     </select>
+                    </div>
+
                 </div>
                 <div class="pt-4">
                     <button type="submit" class="w-full btn-3d bg-green-500 text-white border-green-700 py-3 text-xl">¡Comenzar Aventura!</button>
@@ -262,6 +274,7 @@
                 <div>
                     <label for="modify-username" class="block text-sm font-bold text-slate-700 dark:text-slate-200 mb-1">Nuevo Nombre de Usuario</label>
                     <input type="text" id="modify-username" name="username" class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 rounded-lg focus:ring-2 focus:ring-blue-500" required>
+                    
                 </div>
                 <button type="submit" class="w-full btn-3d bg-green-500 text-white border-green-700 py-3 text-lg">Guardar Cambios</button>
             </form>
