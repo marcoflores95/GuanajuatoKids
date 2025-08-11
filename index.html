@@ -72,6 +72,7 @@
                         <button id="profile-menu-button" class="flex items-center gap-3 p-2 rounded-full bg-slate-200 dark:bg-slate-600 transition-transform hover:scale-105">
                             <span id="profile-menu-name" class="font-bold text-slate-700 dark:text-slate-200 hidden sm:block"></span>
                             <img id="profile-menu-avatar" src="" alt="Avatar del jugador" class="w-10 h-10 rounded-full border-2 border-primary">
+                            <!-- <img src="img/Botones/LogoUsuario_v3.png" alt="Avatar del jugador" class="w-10 h-10 rounded-full border-2 border-primary"> -->
                         </button>
                         <div id="profile-dropdown" class="hidden absolute right-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-xl shadow-lg ring-1 ring-black ring-opacity-5 py-1 z-50">
                             <a href="#" id="change-profile-btn" class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700">Cambiar de Perfil</a>
@@ -149,11 +150,19 @@
 
             <section id="player-dashboard" class="hidden text-center">
                  <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-2xl">
+
                     <div class="flex flex-col items-center gap-4 mb-6">
                         <img id="player-avatar" src="" alt="Avatar del jugador" class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
-                        <h2 id="player-greeting" class="font-title text-4xl md:text-5xl text-title-mustard"></h2>
+                        <h2 id="player-greeting" class="font-title2 text-4xl md:text-5xl text-title-mustard"></h2>
                         <p class="text-slate-500 dark:text-slate-400 text-lg">¿Listo para una nueva aventura?</p>
                     </div>
+
+                    <!--
+                    <div class="flex flex-col items-center gap-4 mb-6">
+                        <img src="img/Botones/LogoUsuario_v3.png" alt="Avatar del jugador" class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
+                        <h2 id="player-greeting" class="font-title text-4xl md:text-5xl text-title-mustard"></h2>
+                        <p class="text-slate-500 dark:text-slate-400 text-lg">¿Listo para una nueva aventura?</p>
+                    </div> -->
 
                     <!--
                     <div class="w-full max-w-md mx-auto flex flex-col items-center justify-center gap-6">
@@ -165,12 +174,6 @@
                     </div> -->
 
                     <div class="w-full max-w-md mx-auto flex flex-col items-center justify-center gap-6">
-                        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-6">
-                            <a href="juegos.html" class="btn-3d bg-blue-500 text-white border-blue-700 px-8 py-4 text-xl">Juega Ahora</a>
-                            <a href="tienda.html" class="btn-3d bg-amber-500 text-white border-amber-700 px-8 py-4 text-xl">Visita la Tienda</a>
-                        </div>
-                        <!-- <a href="#" class="w-full btn-3d bg-purple-500 text-white border-purple-700 px-12 py-5 text-2xl">Visita PIL</a> -->
-                        <!-- <img src="../GuanajuatoKids/img/Botones/btn_Pil.png" alt=""> -->
 
                         <div class="contenedor2">
                             <a href="#">
@@ -178,6 +181,15 @@
                                 <!-- <img src="img/LOGO SEG 2022-01.png" alt="Logo Guanajuato" class="logo-img rounded-full transition-transform group-hover:-rotate-12"> -->
                             </a>  
                         </div>
+
+                        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <a href="juegos.html" class="btn-3d bg-blue-500 text-white border-blue-700 px-8 py-4 text-xl">Juega Ahora</a>
+                            <a href="tienda.html" class="btn-3d bg-amber-500 text-white border-amber-700 px-8 py-4 text-xl">Visita la Tienda</a>
+                            <a href="municipios.html" class="btn-3d bg-green-500 text-white border-green-700 px-8 py-4 text-xl">Municipios</a>
+                            <a href="juegodeexploracion.html" class="btn-3d bg-purple-500 text-white border-purple-700 px-8 py-4 text-xl">Juegos IA</a>
+                        </div>
+                        <!-- <a href="#" class="w-full btn-3d bg-purple-500 text-white border-purple-700 px-12 py-5 text-2xl">Visita PIL</a> -->
+                        <!-- <img src="../GuanajuatoKids/img/Botones/btn_Pil.png" alt=""> -->
 
                     </div>
                 </div>

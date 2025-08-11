@@ -110,18 +110,13 @@ body.dark {
     animation: confetti-fall 4s linear forwards;
 }
 
-#centrar {
-    /*
-    display: flex;
-    justify-items: center;
-    align-items: center; */
-    
-    /*vertical-align: middle !important;*/
 
 
-    display: grid;
-    place-items: center;
-}
+/* Code: Marco Flores
+    Clases de contenedores para visualizar el contorno de los espacios. 
+*/
+
+/*
 
 body{
     border: solid 5px purple;
@@ -139,22 +134,6 @@ body{
     border: solid 2px green;
 }
 
-.contenedor{
-    border: solid 2px blue;
-    display: flex;
-    justify-items: center;
-    align-items: center; 
-    margin: 1%;
-}
-
-.contenedor img{
-    border: solid 2px green;
-    display: flex;
-    max-width: 100%;
-    width: 30%;
-    margin-left: 35%;
-}
-
 .contenedor2{
     border: solid 2px red;
     display: flex;
@@ -168,4 +147,34 @@ body{
     display: flex;
     max-width: 100%;
     width: 100%;
+}
+*/
+
+.contenedor{
+    border: solid 2px transparent;
+    display: flex;
+    justify-items: center;
+    align-items: center; 
+    margin: 1%;
+}
+
+.contenedor img{
+    border: solid 2px transparent;
+    display: flex;
+    max-width: 100%;
+    width: 30%;
+    margin-left: 35%;
+}
+
+.color_v1{
+    color: #1e293b;
+    font-family: 'Fredoka One', cursive;
+}
+
+.font-title_Bd {
+    font-family: 'HelveticaNeueLTStd-Bd';
+}
+
+.font-title_Bd {
+    font-family: 'HelveticaNeueLTStd-Bd';
 }

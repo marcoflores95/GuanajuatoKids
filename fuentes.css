@@ -23,3 +23,38 @@
   font-display: swap;
   src: url('../GuanajuatoKids/fonts/Roboto-Bold.woff2') format('woff2');
 }
+
+@font-face{
+    font-family:'HelveticaNeueLTStd-Bd';
+    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Bd.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'HelveticaNeueLTStd-Blk';
+    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Blk.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'HelveticaNeueLTStd-Lt2';
+    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Lt2.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'HelveticaNeueLTStd-Md';
+    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Md.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'HelveticaNeueLTStd-Th2';
+    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Th2.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
