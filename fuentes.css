@@ -4,7 +4,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('../GuanajuatoKids/fonts/Fredoka-Bold.woff2') format('woff2');
+  src: url('fonts/Fredoka-Bold.woff2') format('woff2');
 }
 
 @font-face {
@@ -12,7 +12,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('../GuanajuatoKids/fonts/Poppins-Bold.woff2') format('woff2');
+  src: url('fonts/Poppins-Bold.woff2') format('woff2');
 }
 
 @font-face {
@@ -21,40 +21,40 @@
   font-weight: 400;
   font-stretch: 100%;
   font-display: swap;
-  src: url('../GuanajuatoKids/fonts/Roboto-Bold.woff2') format('woff2');
+  src: url('fonts/Roboto-Bold.woff2') format('woff2');
 }
 
 @font-face{
     font-family:'HelveticaNeueLTStd-Bd';
-    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Bd.otf') format('otf');
+    src: url('fonts/HelveticaNeueLTStd-Bd.otf') format('otf');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face{
     font-family:'HelveticaNeueLTStd-Blk';
-    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Blk.otf') format('otf');
+    src: url('fonts/HelveticaNeueLTStd-Blk.otf') format('otf');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face{
     font-family:'HelveticaNeueLTStd-Lt2';
-    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Lt2.otf') format('otf');
+    src: url('fonts/HelveticaNeueLTStd-Lt2.otf') format('otf');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face{
     font-family:'HelveticaNeueLTStd-Md';
-    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Md.otf') format('otf');
+    src: url('fonts/HelveticaNeueLTStd-Md.otf') format('otf');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face{
     font-family:'HelveticaNeueLTStd-Th2';
-    src: url('../GuanajuatoKids/fonts/HelveticaNeueLTStd-Th2.otf') format('otf');
+    src: url('fonts/HelveticaNeueLTStd-Th2.otf') format('otf');
     font-weight: normal;
     font-style: normal;
 }

@@ -30,9 +30,9 @@ const DOMElements = {
 
 // URLs de los formularios de Microsoft Forms
 const FORMS_URLS = {
-    parent: "https://forms.office.com/r/su-enlace-para-padres", // REEMPLAZAR CON TU ENLACE REAL
-    teacher: "https://forms.office.com/r/su-enlace-para-docentes", // REEMPLAZAR CON TU ENLACE REAL
-    external: "https://forms.office.com/r/su-enlace-para-visitantes" // REEMPLAZAR CON TU ENLACE REAL
+    Padres: "https://forms.office.com/Pages/ResponsePage.aspx?id=xrKoF562H0-Dd6Z5865LR8KfmJrp3oFPsTortgfCnclURU8wUFpUNERPTERNUVE2SzBEVDhDVFpRNi4u", // REEMPLAZAR CON TU ENLACE REAL
+    Docente: "https://forms.office.com/Pages/ResponsePage.aspx?id=xrKoF562H0-Dd6Z5865LR8KfmJrp3oFPsTortgfCnclUQ0VNTlpJM0hSWE5RQTdPODIzRUNXRkpIMC4u", // REEMPLAZAR CON TU ENLACE REAL
+    Visitante: "https://forms.office.com/Pages/ResponsePage.aspx?id=xrKoF562H0-Dd6Z5865LR8KfmJrp3oFPsTortgfCnclUODZTQjRDRkpXWDdVN1ZXQjg3VlpWUVJIMC4u" // REEMPLAZAR CON TU ENLACE REAL
 };
 
 export function updateHeaderUI() {
@@ -52,10 +52,15 @@ function applyTheme(theme) {
             document.documentElement.classList.add('dark');
             DOMElements.header.themeIconSun?.classList.add('hidden');
             DOMElements.header.themeIconMoon?.classList.remove('hidden');
+            document.getElementById("LogoAzul").style.display = "none";
+            document.getElementById("LogoBlanco").style.display = "block";
+
         } else {
             document.documentElement.classList.remove('dark');
             DOMElements.header.themeIconSun?.classList.remove('hidden');
             DOMElements.header.themeIconMoon?.classList.add('hidden');
+            document.getElementById("LogoAzul").style.display = "block";
+            document.getElementById("LogoBlanco").style.display = "none";
         }
     } catch (error) {
         console.error("Error en applyTheme:", error);
@@ -64,11 +69,12 @@ function applyTheme(theme) {
 
 /**
  * Abre el modal del iframe y carga la URL correspondiente.
- * @param {string} role - El rol ('parent', 'teacher', 'external').
+ * @param {string} role - El rol ('Padres', 'Docente', 'Visitante').
  */
 function openFormsModal(role) {
     const url = FORMS_URLS[role];
-    const title = `Formulario para ${role.charAt(0).toUpperCase() + role.slice(1)}`;
+    /*const title = `Formulario para Marco ${role.charAt(0).toUpperCase() + role.slice(1)}`;*/
+    const title = `Formulario ${role.charAt(0).toUpperCase() + role.slice(1)}`;
 
     if (DOMElements.iframeModal.modal && DOMElements.iframeModal.content && url) {
         DOMElements.iframeModal.title.textContent = title;

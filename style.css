@@ -110,46 +110,6 @@ body.dark {
     animation: confetti-fall 4s linear forwards;
 }
 
-
-
-/* Code: Marco Flores
-    Clases de contenedores para visualizar el contorno de los espacios. 
-*/
-
-/*
-
-body{
-    border: solid 5px purple;
-}
-
-.container{
-    border: solid 2px red;
-}
-
-.w-full{
-   border: solid 2px orange; 
-}
-
-.grid{
-    border: solid 2px green;
-}
-
-.contenedor2{
-    border: solid 2px red;
-    display: flex;
-    justify-items: center;
-    align-items: center; 
-    margin: 1%;
-}
-
-.contenedor2 img{
-    border: solid 2px green;
-    display: flex;
-    max-width: 100%;
-    width: 100%;
-}
-*/
-
 .contenedor{
     border: solid 2px transparent;
     display: flex;
@@ -166,15 +126,122 @@ body{
     margin-left: 35%;
 }
 
-.color_v1{
-    color: #1e293b;
-    font-family: 'Fredoka One', cursive;
-}
-
+/*Fuentes*/
 .font-title_Bd {
     font-family: 'HelveticaNeueLTStd-Bd';
 }
+.font-title_Blk {
+    font-family: 'HelveticaNeueLTStd-Blk';
+}
+.font-title_Lt2 {
+    font-family: 'HelveticaNeueLTStd-Lt2';
+}
+.font-title_Md {
+    font-family: 'HelveticaNeueLTStd-Md';
+}
+.font-title_Th2 {
+    font-family: 'HelveticaNeueLTStd-Th2';
+}
 
-.font-title_Bd {
-    font-family: 'HelveticaNeueLTStd-Bd';
+.btn_regresar{
+    max-width: 100%;
+    width: 7.5%;
+    height: auto;
+    cursor: pointer;  
+      
+    /*cursor: pointer;
+    transition: all 0.5s ease-in-out;*/
+}
+
+.btn_regresar:hover{ 
+    transform: scale(1.1);
+    transition: all .3s ease-in-out;
+    /*cursor: pointer;
+    transition: all 0.5s ease-in-out;*/
+}
+
+.centrar_logo{
+    margin-left: 10%;
+}
+
+.espacio {
+    margin: 2.5%;
+}
+
+.color_bienvenida{
+    font-weight: bold;
+    color: #1d71ed;
+    /*font-family:'HelveticaNeueLTStd-Bd';*/
+}
+
+.color_descripcion{
+    font-weight: bold;
+    color: #20201e;
+}
+
+.btn_tema{
+  height: 2.5rem;
+}
+
+/*Clases btn_guardar*/
+.btn_guardar{
+    max-width: 100%;
+    width: 25%;
+    height: auto;
+}
+.centrar_guardar img{
+    margin-left: 40%;
+}
+
+/*Clases btn_comenzar*/
+.btn_comenzar{
+    max-width: 100%;
+    width: 35%;
+    height: auto;
+    
+}
+.centrar_comenzar img{
+    margin-left: 32.5%;
+    cursor: pointer; 
+}
+
+.btn_comenzar_formularios{
+    max-width: 100%;
+    width: 20%;
+    height: auto;
+    cursor: pointer;
+}
+
+.btn_guardar_estructura{
+      background-color: #ff6704;    /* Verde */
+      color: white;     
+      font-weight: bold;            /* Texto blanco */
+      padding: 12px 48px;           /* Espaciado interno */
+      border: none;                 /* Quitar borde */
+      border-radius: 100px;          /* Bordes redondeados */
+      font-size: 20px;              /* Tamaño de fuente */                                 /* Cursor tipo mano */
+}
+
+#LogoAzul{
+    display: none;
+}
+
+#LogoBlanco{
+    display: block;
+}
+
+.btn_logo{
+    max-width: 100%;
+    width: 20%;
+    height: auto;
+}
+
+.img_ninos{
+    max-width: 100%;
+    width: 35%;
+    height: auto;
+}
+
+.seleccionar_genero{
+    margin-left: 25%;
 }

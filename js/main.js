@@ -103,7 +103,7 @@ function updateProfileMenu(playerData) {
     if (DOMElements.profileMenuAvatar) {
         DOMElements.profileMenuAvatar.src = playerData.currentAvatarUrl || AVATARS.find(a => a.id === playerData.currentAvatarId)?.url;
     }
-}
+} 
 
 function toggleNavAndDashboard(playerData) {
     const isLoggedIn = !!playerData;

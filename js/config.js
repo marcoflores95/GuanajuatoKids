@@ -11,7 +11,12 @@
 export const PLAYER_DATA_KEY = 'guanajuatoKidsPlayerData_v2';
 
 export const AVATARS = [
-    { id: 'avatar01', url: 'https://placehold.co/128x128/3b82f6/ffffff?text=B1', name: 'Explorador Azul', cost: 0, unlocked: true },
+   
+    { id: 'player-avatar', url: 'img/Botones/LogoUsuario.png', name: 'gender', cost: 0, unlocked: true },
+    { id: 'profile-menu-avatar', url: 'img/Botones/LogoUsuario.png', name: 'gender', cost: 0, unlocked: true },
+
+    /*    
+    { id: 'avatar01', url: 'https://placehold.co/128x128/3b82f6/ffffff?text=B1', name: 'Explorador Azul', cost: 0, unlocked: true }
     { id: 'avatar02', url: 'https://placehold.co/128x128/ec4899/ffffff?text=G1', name: 'Aventurera Rosa', cost: 100 },
     { id: 'avatar03', url: 'https://placehold.co/128x128/f59e0b/ffffff?text=C1', name: 'Capitán Naranja', cost: 150 },
     { id: 'avatar04', url: 'https://placehold.co/128x128/22c55e/ffffff?text=N1', name: 'Ninja Verde', cost: 200 },
@@ -36,7 +41,7 @@ export const AVATARS = [
     { id: 'avatar22', url: 'https://placehold.co/128x128/7e22ce/ffffff?text=H1', name: 'Huapanguero Poeta', cost: 1600 },
     { id: 'avatar23', url: 'https://placehold.co/128x128/4a044e/ffffff?text=L1', name: 'Luchador Enmascarado', cost: 1800 },
     { id: 'avatar24', url: 'https://placehold.co/128x128/ea580c/ffffff?text=F2', name: 'Globo Aerostático', cost: 2000 },
-    { id: 'avatar25', url: 'https://placehold.co/128x128/ca8a04/ffffff?text=L2', name: 'Leyenda Dorada', cost: 2500 },
+    { id: 'avatar25', url: 'https://placehold.co/128x128/ca8a04/ffffff?text=L2', name: 'Leyenda Dorada', cost: 2500 }, */
 
 ];
 
